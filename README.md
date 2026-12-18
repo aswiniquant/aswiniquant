@@ -30,3 +30,11 @@ Independent quantitative developer and researcher focused on **functional progra
 * **Practices:** Zero-mutation functional architectures, strict compile-time invariants, causal prefix-invariance testing, and automated GitHub Actions CI across core repositories.
 
 ---
+
+## About & Contact 
+
+I'm an independent learner based in Chennai, India, building quantitative research and systems software from first principles—focusing on exact numerical methods, pure functional architectures in OCaml, and reproducible empirical validation. I'm currently preparing for undergraduate study in Fall 2027 and always appreciate technical feedback or code review on any repository above.
+
+* **Email:** aswinimathialaganxx@gmail.com
+
+---
